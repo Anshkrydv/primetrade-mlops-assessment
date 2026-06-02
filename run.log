@@ -1,0 +1,22 @@
+2026-06-03T00:38:09  INFO      ============================================================
+2026-06-03T00:38:09  INFO      MLOps Signal Pipeline - job started
+2026-06-03T00:38:09  INFO        input    : data.csv
+2026-06-03T00:38:09  INFO        config   : config.yaml
+2026-06-03T00:38:09  INFO        output   : metrics.json
+2026-06-03T00:38:09  INFO        log-file : run.log
+2026-06-03T00:38:09  INFO      ============================================================
+2026-06-03T00:38:09  INFO      Config loaded  - seed=42  window=5  version=v1
+2026-06-03T00:38:09  DEBUG     NumPy random seed set to 42
+2026-06-03T00:38:09  INFO      Dataset loaded - 10000 rows, 7 columns
+2026-06-03T00:38:09  DEBUG     Columns: ['timestamp', 'open', 'high', 'low', 'close', 'volume_btc', 'volume_usd']
+2026-06-03T00:38:09  INFO      Computing rolling mean  (window=5)...
+2026-06-03T00:38:09  INFO      Rolling mean complete - 9996 valid values, 4 NaN (warm-up rows excluded from signal)
+2026-06-03T00:38:09  INFO      Generating binary signal ...
+2026-06-03T00:38:09  INFO      Signal generation complete - 1s: 4989  0s: 5007  (NaN warm-up rows: 4)
+2026-06-03T00:38:09  INFO      ----------------------------------------
+2026-06-03T00:38:09  INFO      rows_processed : 10000
+2026-06-03T00:38:09  INFO      signal_rate    : 0.499100
+2026-06-03T00:38:09  INFO      latency_ms     : 23
+2026-06-03T00:38:09  INFO      ----------------------------------------
+2026-06-03T00:38:09  INFO      Metrics written to metrics.json
+2026-06-03T00:38:09  INFO      Job ended with status=success
